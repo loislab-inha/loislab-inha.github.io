@@ -329,7 +329,7 @@ html[data-lang="ko"] .lede { max-width: 30em; }
   .join-band p { font-size: 17.5px; }
 }
 
-html[data-lang="en"] .theme-sub, html[data-lang="en"] .ti-text small { display: none !important; }
+html[data-lang="en"] .theme-sub { display: none !important; }
 @media (max-width: 960px) {
   .theme-index { grid-template-columns: 1fr; }
   .theme-index li + li { border-left: 0; border-top: 1px solid var(--line); }
@@ -607,3 +607,6 @@ html[data-lang="en"] .wp-group .group-sub { font-size: 16px; }
 @media (min-width: 721px) {
   .pub-year, .wp-group { grid-template-columns: calc(var(--pub-indent, 136px) - 32px) 1fr; }
 }
+/* 첫 페이지 연구 분야 카드: 영문 제목은 한 번만 두고, 영문 모드에서는 그 영문 줄을 제목 모양으로 */
+html[data-lang="en"] .ti-text small { margin-top: 0; font-size: 20px; line-height: 1.4; letter-spacing: -.015em; font-weight: 720; color: var(--ink); }
+@media (max-width: 720px) { html[data-lang="en"] .ti-text small { font-size: 18px; } }

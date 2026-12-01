@@ -142,7 +142,7 @@
   /* ---------- people page: alumni ---------- */
   const alumniSec = $("alumni");
   if (alumniSec && typeof ALUMNI !== "undefined" && ALUMNI.length) {
-    const degreeLabel = (d) => d === "phd" ? "Ph.D." : "M.S.";
+    const degreeLabel = (d) => d === "phd" ? bi({ ko: "박사", en: "Ph.D." }) : bi({ ko: "석사", en: "M.S." });
     const row = (m) => {
       const links = [
         m.scholar ? `<a class="text-link" href="${esc(m.scholar)}" target="_blank" rel="noopener">Google Scholar</a>` : "",
@@ -269,9 +269,9 @@
 
     if (typeof WORKING_PAPERS !== "undefined") {
       const groups = [
-        ["review", { ko: "심사 중", en: "Under review" }],
+        ["review", { ko: "심사 중", en: "Under Review" }],
         ["submitted", { ko: "투고 완료", en: "Submitted" }],
-        ["preparation", { ko: "준비 중", en: "In preparation" }],
+        ["preparation", { ko: "준비 중", en: "In Preparation" }],
       ];
       $("wp-groups").innerHTML = groups.map(([key, label]) => {
         const items = WORKING_PAPERS.filter((p) => p.status === key);

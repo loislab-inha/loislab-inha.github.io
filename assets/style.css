@@ -610,3 +610,6 @@ html[data-lang="en"] .wp-group .group-sub { font-size: 16px; }
 /* 첫 페이지 연구 분야 카드: 영문 제목은 한 번만 두고, 영문 모드에서는 그 영문 줄을 제목 모양으로 */
 html[data-lang="en"] .ti-text small { margin-top: 0; font-size: 20px; line-height: 1.4; letter-spacing: -.015em; font-weight: 720; color: var(--ink); }
 @media (max-width: 720px) { html[data-lang="en"] .ti-text small { font-size: 18px; } }
+
+/* hidden 속성이 붙은 요소는 버튼 등 display 지정과 상관없이 항상 숨김 */
+[hidden] { display: none !important; }

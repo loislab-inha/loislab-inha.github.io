@@ -367,7 +367,7 @@ const ALUMNI = [
     current: { ko: "COSRX SCP(Supply Chain Planning)팀 팀장", en: "Team Lead, Supply Chain Planning Team, COSRX" } },
   { degree: "ms", year: 2014, name: { ko: "송영훈", en: "Young-Hun Song" },
     thesis: { ko: "탄소세를 고려한 정기선사의 속도, 주유, 항로 결정문제에 관한 연구",
-              en: "A Study on Speed, Bunkering, and Routing of a Liner Ship considering Carbon Tax" },
+              en: "A Study on Speed, Bunkering, and Routing of a Liner Ship Considering Carbon Tax" },
     current: { ko: "PwC 컨설팅 Operations 본부 Senior Manager", en: "Senior Manager, Operations, PwC Consulting" },
     history: { ko: ["한솔로지스틱스", "CJ대한통운", "KPMG", "쿠팡"],
                en: ["Hansol Logistics", "CJ Logistics", "KPMG", "Coupang"] } },

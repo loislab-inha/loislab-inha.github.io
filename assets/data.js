@@ -400,7 +400,7 @@ const ALUMNI = [
    journal 은 심사 중·투고 완료 논문에만 적습니다 (준비 중 논문의 목표 학술지는 공개하지 않음).
    논문 상태가 바뀌면 status 를 고치고, 게재가 확정되면 PUBLICATIONS 로 옮기세요.
    --------------------------------------------------------------------- */
-const WORKING_PAPERS_ASOF = { ko: "2026년 11월 기준", en: "As of November 2026" };
+const WORKING_PAPERS_ASOF = { ko: "2026년 12월 기준", en: "As of December 2026" };
 const WORKING_PAPERS = [
   { status: "review", note: { ko: "2차 수정본 제출", en: "2nd revision submitted" },
     t: "Designing Collaborative Drone-Van Blood Distribution Networks for Emergency and Regular Demands",
@@ -409,7 +409,7 @@ const WORKING_PAPERS = [
     t: "Integrated Zone Assignment and Routing with Driver Preference for Early-Morning Last-Mile Delivery",
     a: "JM Jang, HJ Kim", v: "Computers & Industrial Engineering" },
 
-  { status: "submitted",
+  { status: "review",
     t: "Experiential Trade-Offs in Order Picking: Physical Fatigue versus Cognitive Burden in a Fulfillment Center",
     a: "DH Son, JS Lee, JM Jang, HJ Kim", v: "International Journal of Logistics Management" },
   { status: "submitted",
